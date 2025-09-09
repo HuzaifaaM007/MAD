@@ -1,3 +1,6 @@
+// NAME => Huzaifa Murtaza
+// REG_NO => Sp23-BSE-007
+
 function SolveThis(obj) {
     let res = {};  
 
